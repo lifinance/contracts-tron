@@ -5241,6 +5241,12 @@
             "functions": {
               "0x6495aad3": "swapExact(uint256,uint256,(address,address,address,address,uint24,int24,address,bytes)[],uint256,address,(address,address,address,uint16,uint16,uint16,address,uint16,uint256,bool,bool))"
             }
+          },
+          {
+            "address": "0x80656aa3142a935c25f730ea82de114ef4a57479",
+            "functions": {
+              "0x6495aad3": "swapExact(uint256,uint256,(address,address,address,address,uint24,int24,address,bytes)[],uint256,address,(address,address,address,uint16,uint16,uint16,address,uint16,uint256,bool,bool))"
+            }
           }
         ],
         "xlayer": [
@@ -5313,6 +5319,12 @@
             "functions": {
               "0x6495aad3": "swapExact(uint256,uint256,(address,address,address,address,uint24,int24,address,bytes)[],uint256,address,(address,address,address,uint16,uint16,uint16,address,uint16,uint256,bool,bool))"
             }
+          },
+          {
+            "address": "0x302a6e0ce29361cbcc10dede65998283dd8a17ac",
+            "functions": {
+              "0x6495aad3": "swapExact(uint256,uint256,(address,address,address,address,uint24,int24,address,bytes)[],uint256,address,(address,address,address,uint16,uint16,uint16,address,uint16,uint256,bool,bool))"
+            }
           }
         ],
         "plasma": [
@@ -5352,6 +5364,22 @@
             "address": "0x7d88c8decbeb73d570cd163ca9a773d767f26317",
             "functions": {
               "0x6495aad3": "swapExact(uint256,uint256,(address,address,address,address,uint24,int24,address,bytes)[],uint256,address,(address,address,address,uint16,uint16,uint16,address,uint16,uint256,bool,bool))"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "PolySwap",
+      "key": "polyswap",
+      "logoURI": "https://raw.githubusercontent.com/lifinance/types/main/src/assets/icons/bridges/polymer.svg",
+      "webUrl": "https://polymerlabs.org",
+      "contracts": {
+        "robinhood": [
+          {
+            "address": "0xa701788e9a0d824d41da7536221c338235e16fd7",
+            "functions": {
+              "0x2213bc0b": "exec(address,address,uint256,address,bytes)"
             }
           }
         ]
